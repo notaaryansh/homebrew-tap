@@ -1,6 +1,6 @@
 cask "velvet" do
-  version "0.1.0"
-  sha256 "19f0511832cd2b93b6a1bc8eac1c17f87322462b1e4081b68153df68dbf85fbf"
+  version "0.1.1"
+  sha256 "f27117d0a58519f2108e799eebef9147ecf7ad676cb891b9f0e2aaa6e4645cfc"
 
   url "https://github.com/notaaryansh/velvet/releases/download/v#{version}/Velvet-#{version}.dmg"
   name "Velvet"
